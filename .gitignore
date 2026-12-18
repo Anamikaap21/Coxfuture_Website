@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/
+
+# Environment variables
+.env*
+!.env.example
+
+# Production build
+dist/
+build/
+out/
+.next/
+
+# Testing
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Deployment
+.vercel/
+
+# Security
+*.pem
+
+# TypeScript
+*.tsbuildinfo
+
+# Cache
+.cache/
+.vite/

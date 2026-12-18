@@ -1,0 +1,387 @@
+.cx-universe {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.cx-u-aura {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(129, 82, 245, 0.44) 0%,
+    rgba(81, 37, 184, 0.28) 45%,
+    transparent 72%
+  );
+  filter: blur(36px);
+  pointer-events: none;
+}
+
+.cx-u-scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Connecting Light Trails */
+.cx-u-trails {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cx-u-trail-flow {
+  animation: cxTrailDash 14s linear infinite;
+}
+
+.cx-u-trail-flow-rev {
+  animation: cxTrailDashRev 16s linear infinite;
+}
+
+@keyframes cxTrailDash {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes cxTrailDashRev {
+  to {
+    stroke-dashoffset: 120;
+  }
+}
+
+/* 3D Orbital Rings */
+.cx-u-tilt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cx-u-tilt-1 {
+  transform: perspective(900px) rotateX(66deg) rotateY(-24deg);
+}
+
+.cx-u-tilt-2 {
+  transform: perspective(900px) rotateX(68deg) rotateY(26deg);
+}
+
+.cx-u-tilt-3 {
+  transform: perspective(900px) rotateX(52deg) rotateY(4deg);
+}
+
+.cx-u-ring {
+  position: relative;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+}
+
+.cx-u-ring-1 {
+  width: 86%;
+  height: 86%;
+  border: 2px solid rgba(234, 227, 255, 0.48);
+  box-shadow:
+    0 0 22px rgba(129, 82, 245, 0.42),
+    inset 0 0 18px rgba(129, 82, 245, 0.22);
+}
+
+.cx-u-ring-2 {
+  width: 72%;
+  height: 72%;
+  border: 2px dashed rgba(129, 82, 245, 0.78);
+  box-shadow: 0 0 16px rgba(129, 82, 245, 0.3);
+}
+
+.cx-u-ring-3 {
+  width: 96%;
+  height: 96%;
+  border: 1.5px solid rgba(234, 227, 255, 0.28);
+}
+
+.cx-u-orbiter {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 0 14px var(--violet-electric), 0 0 24px var(--lavender-soft);
+}
+
+.cx-u-orbiter-a {
+  top: -4.5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cx-u-orbiter-b {
+  bottom: -4.5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7px;
+  height: 7px;
+  background: var(--lavender-soft);
+}
+
+.cx-u-orbiter-c {
+  right: -4.5px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--violet-electric);
+}
+
+.cx-u-orbiter-d {
+  left: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+}
+
+/* Floating Translucent Geometric Facets */
+.cx-u-geo {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(234, 227, 255, 0.28);
+  background: linear-gradient(135deg, rgba(234, 227, 255, 0.16), rgba(129, 82, 245, 0.08));
+}
+
+.cx-u-geo-hex {
+  width: 34px;
+  height: 38px;
+  top: 22%;
+  right: 17%;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.cx-u-geo-diamond {
+  width: 24px;
+  height: 24px;
+  bottom: 22%;
+  left: 17%;
+  border-radius: 6px;
+}
+
+/* Central Glowing 3D Sphere */
+.cx-u-sphere-wrap {
+  position: relative;
+  z-index: 3;
+  width: 44%;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cx-u-sphere-halo {
+  position: absolute;
+  inset: -18%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(129, 82, 245, 0.58) 0%,
+    rgba(81, 37, 184, 0.25) 55%,
+    transparent 74%
+  );
+  filter: blur(18px);
+}
+
+.cx-u-sphere {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.52) 0%, rgba(234, 227, 255, 0.22) 22%, transparent 48%),
+    radial-gradient(circle at 68% 72%, rgba(41, 38, 51, 0.72) 0%, transparent 56%),
+    linear-gradient(145deg, var(--violet-electric) 0%, var(--purple-primary) 54%, var(--purple-dark) 100%);
+  border: 1.5px solid rgba(234, 227, 255, 0.5);
+  box-shadow:
+    inset -18px -22px 36px rgba(41, 38, 51, 0.62),
+    inset 12px 12px 28px rgba(234, 227, 255, 0.34),
+    0 22px 60px rgba(24, 10, 56, 0.65),
+    0 0 44px rgba(129, 82, 245, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cx-u-sphere-sheen {
+  position: absolute;
+  top: 8%;
+  left: 14%;
+  width: 40%;
+  height: 24%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(255, 255, 255, 0.55), transparent 72%);
+  transform: rotate(-28deg);
+  pointer-events: none;
+}
+
+.cx-u-wireframe,
+.cx-u-wireframe-inner {
+  position: absolute;
+  inset: 6%;
+  width: 88%;
+  height: 88%;
+  pointer-events: none;
+}
+
+.cx-u-sphere-core-glow {
+  width: 34%;
+  height: 34%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--white) 0%, var(--lavender-soft) 35%, rgba(129, 82, 245, 0) 72%);
+  opacity: 0.55;
+  filter: blur(4px);
+}
+
+/* Glowing Particles */
+.cx-u-particle {
+  position: absolute;
+  z-index: 2;
+  border-radius: 50%;
+  background: var(--lavender-soft);
+  box-shadow: 0 0 10px var(--violet-electric), 0 0 18px rgba(234, 227, 255, 0.7);
+  pointer-events: none;
+}
+
+/* Floating Holographic Glassmorphism Capability Nodes */
+.cx-u-node {
+  position: absolute;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px 8px 9px;
+  border-radius: 999px;
+  background: rgba(41, 38, 51, 0.64);
+  border: 1px solid rgba(234, 227, 255, 0.3);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 14px 30px rgba(20, 10, 44, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  color: var(--white);
+  white-space: nowrap;
+}
+
+.cx-u-node-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--purple-primary), var(--violet-electric));
+  border: 1px solid rgba(234, 227, 255, 0.35);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 14px rgba(129, 82, 245, 0.5);
+}
+
+.cx-u-node-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--lavender-soft);
+}
+
+/* Well-spaced radial placement inside bounds */
+.cx-u-node-1 {
+  top: 10%;
+  left: 6%;
+}
+
+.cx-u-node-2 {
+  top: 10%;
+  right: 8%;
+}
+
+.cx-u-node-3 {
+  top: 47%;
+  right: 0%;
+}
+
+.cx-u-node-4 {
+  bottom: 11%;
+  right: 8%;
+}
+
+.cx-u-node-5 {
+  bottom: 11%;
+  left: 6%;
+}
+
+.cx-u-node-6 {
+  top: 47%;
+  left: 0%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cx-u-trail-flow,
+  .cx-u-trail-flow-rev {
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .cx-universe {
+    max-width: 340px;
+  }
+
+  .cx-u-node {
+    padding: 6px 10px 6px 6px;
+    gap: 6px;
+  }
+
+  .cx-u-node-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .cx-u-node-icon svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .cx-u-node-label {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cx-u-node {
+    padding: 5px 8px 5px 5px;
+    gap: 5px;
+  }
+
+  .cx-u-node-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .cx-u-node-label {
+    font-size: 9.5px;
+  }
+}

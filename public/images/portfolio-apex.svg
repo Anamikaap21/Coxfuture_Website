@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#12121A"/>
+  <rect x="64" y="64" width="672" height="432" rx="20" fill="#0A0A0F" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="112" y="340" width="56" height="100" rx="8" fill="#7C3AED" fill-opacity="0.6"/>
+  <rect x="196" y="300" width="56" height="140" rx="8" fill="#7C3AED" fill-opacity="0.8"/>
+  <rect x="280" y="250" width="56" height="190" rx="8" fill="#3B82F6" fill-opacity="0.7"/>
+  <rect x="364" y="200" width="56" height="240" rx="8" fill="#3B82F6"/>
+  <rect x="448" y="160" width="56" height="280" rx="8" fill="#06B6D4" fill-opacity="0.8"/>
+  <rect x="532" y="120" width="56" height="320" rx="8" fill="#06B6D4"/>
+  <rect x="616" y="100" width="56" height="340" rx="8" fill="#7C3AED"/>
+  <text x="112" y="140" fill="#F5F5F7" font-family="sans-serif" font-size="24" font-weight="bold">ORGANIC TRAFFIC +340%</text>
+</svg>

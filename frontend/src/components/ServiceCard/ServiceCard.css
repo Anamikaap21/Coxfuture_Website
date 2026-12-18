@@ -1,0 +1,283 @@
+.cx-svc-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 18px 40px -28px rgba(41, 38, 51, 0.18);
+  transition:
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Violet gradient top accent bar */
+.cx-svc-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, var(--purple-primary), var(--violet-electric));
+  opacity: 0.55;
+  transition: opacity 0.3s ease, left 0.3s ease, right 0.3s ease;
+}
+
+.cx-svc-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--violet-electric);
+  box-shadow:
+    0 28px 60px -24px rgba(81, 37, 184, 0.34),
+    0 0 0 1px rgba(129, 82, 245, 0.25);
+}
+
+.cx-svc-card:hover::before {
+  opacity: 1;
+  left: 0;
+  right: 0;
+  border-radius: 0;
+}
+
+/* Charcoal Card Variation */
+.cx-svc-card.is-charcoal {
+  background:
+    radial-gradient(320px 260px at 100% 0%, rgba(129, 82, 245, 0.2), transparent 70%),
+    var(--charcoal);
+  border-color: rgba(129, 82, 245, 0.25);
+  color: var(--white);
+  box-shadow: 0 24px 50px -24px rgba(41, 38, 51, 0.45);
+}
+
+.cx-svc-card.is-charcoal:hover {
+  border-color: var(--violet-electric);
+  box-shadow:
+    0 30px 64px -22px rgba(81, 37, 184, 0.5),
+    0 0 0 1px rgba(129, 82, 245, 0.45);
+}
+
+/* Featured Deep Purple Gradient Variation */
+.cx-svc-card.is-featured {
+  background:
+    radial-gradient(360px 280px at 100% 0%, rgba(129, 82, 245, 0.38), transparent 70%),
+    linear-gradient(145deg, var(--purple-primary) 0%, var(--purple-dark) 100%);
+  border-color: rgba(234, 227, 255, 0.28);
+  color: var(--white);
+  box-shadow: 0 28px 60px -24px rgba(53, 20, 119, 0.55);
+}
+
+.cx-svc-card.is-featured:hover {
+  border-color: var(--lavender-soft);
+  box-shadow: 0 34px 70px -22px rgba(129, 82, 245, 0.6);
+}
+
+.cx-svc-pattern {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 120px;
+  height: 120px;
+  color: var(--purple-primary);
+  pointer-events: none;
+}
+
+.cx-svc-card.is-charcoal .cx-svc-pattern,
+.cx-svc-card.is-featured .cx-svc-pattern {
+  color: var(--lavender-soft);
+}
+
+.cx-svc-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cx-svc-num {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--purple-primary);
+  letter-spacing: 0.08em;
+}
+
+.cx-svc-card.is-charcoal .cx-svc-num,
+.cx-svc-card.is-featured .cx-svc-num {
+  color: var(--lavender-soft);
+}
+
+.cx-svc-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cx-svc-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--lavender-soft);
+  color: var(--purple-dark);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-badge {
+  background: rgba(129, 82, 245, 0.24);
+  color: var(--lavender-soft);
+  border: 1px solid rgba(129, 82, 245, 0.4);
+}
+
+.cx-svc-card.is-featured .cx-svc-badge {
+  background: var(--white);
+  color: var(--purple-dark);
+}
+
+/* Deep Purple Icon Backgrounds */
+.cx-svc-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, var(--purple-primary), var(--violet-electric));
+  border: 1px solid rgba(234, 227, 255, 0.28);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 18px rgba(81, 37, 184, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cx-svc-card:hover .cx-svc-icon {
+  transform: scale(1.06);
+  box-shadow: 0 10px 24px rgba(129, 82, 245, 0.45);
+}
+
+.cx-svc-card.is-featured .cx-svc-icon {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--white);
+}
+
+.cx-svc-title {
+  position: relative;
+  z-index: 1;
+  margin: 4px 0 0;
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: var(--charcoal);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-title,
+.cx-svc-card.is-featured .cx-svc-title {
+  color: var(--white);
+}
+
+.cx-svc-desc {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--slate);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-desc,
+.cx-svc-card.is-featured .cx-svc-desc {
+  color: var(--lavender-soft);
+}
+
+.cx-svc-subs {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cx-svc-subs li {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--light-grey);
+  color: var(--charcoal);
+  border: 1px solid var(--line);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-subs li {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(234, 227, 255, 0.16);
+  color: var(--white);
+}
+
+.cx-svc-card.is-featured .cx-svc-subs li {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: var(--white);
+}
+
+.cx-svc-foot {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-foot,
+.cx-svc-card.is-featured .cx-svc-foot {
+  border-top-color: rgba(234, 227, 255, 0.18);
+}
+
+.cx-svc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--purple-primary);
+}
+
+.cx-svc-card.is-charcoal .cx-svc-link {
+  color: var(--violet-electric);
+}
+
+.cx-svc-card.is-featured .cx-svc-link {
+  color: var(--white);
+}
+
+.cx-svc-arrow {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cx-svc-card:hover .cx-svc-arrow {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 480px) {
+  .cx-svc-card {
+    padding: 24px 20px;
+    border-radius: 22px;
+  }
+
+  .cx-svc-title {
+    font-size: 22px;
+  }
+}

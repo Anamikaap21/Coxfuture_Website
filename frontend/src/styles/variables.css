@@ -1,0 +1,44 @@
+:root {
+  /* Final CoxFuture Brand Color Palette */
+  --purple-primary: #5125b8;
+  --violet-electric: #8152f5;
+  --purple-dark: #351477;
+  --charcoal: #292633;
+  --slate: #514b60;
+  --light-grey: #f2f0f6;
+  --lavender-soft: #eae3ff;
+  --white: #ffffff;
+
+  /* Semantic Design Tokens */
+  --paper: #ffffff;
+  --paper-soft: #f2f0f6;
+  --surface: #ffffff;
+  --ink: #292633;
+  --body: #514b60;
+  --muted: #514b60;
+  --line: #e2dce9;
+
+  /* Typography Families */
+  --display: "Space Grotesk", system-ui, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --max-w: 1320px;
+  --side: 40px;
+  --nav-h: 78px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --side: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --side: 18px;
+    --nav-h: 70px;
+  }
+}

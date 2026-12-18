@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <rect width="800" height="460" fill="#12121A"/>
+  <rect x="36" y="36" width="728" height="388" rx="18" fill="#0A0A0F" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="64" y="68" width="200" height="86" rx="12" fill="#171722"/>
+  <rect x="284" y="68" width="200" height="86" rx="12" fill="#171722"/>
+  <rect x="504" y="68" width="232" height="86" rx="12" fill="#7C3AED" fill-opacity="0.22" stroke="#7C3AED" stroke-opacity="0.5"/>
+  <text x="84" y="102" fill="#9CA3AF" font-family="sans-serif" font-size="13">MAP PACK RANK</text>
+  <text x="84" y="134" fill="#06B6D4" font-family="sans-serif" font-size="24" font-weight="bold">#1 Local</text>
+  <text x="304" y="102" fill="#9CA3AF" font-family="sans-serif" font-size="13">MONTHLY CALLS</text>
+  <text x="304" y="134" fill="#F5F5F7" font-family="sans-serif" font-size="24" font-weight="bold">310+</text>
+  <text x="524" y="102" fill="#9CA3AF" font-family="sans-serif" font-size="13">LEAD GROWTH</text>
+  <text x="524" y="134" fill="#F5F5F7" font-family="sans-serif" font-size="24" font-weight="bold">+250%</text>
+  <path d="M76 355 Q190 340 270 295 T470 235 T710 175" stroke="#06B6D4" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

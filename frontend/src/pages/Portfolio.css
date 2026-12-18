@@ -1,0 +1,217 @@
+.cx-port-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cx-port-filter {
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--charcoal);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.cx-port-filter:hover {
+  border-color: var(--violet-electric);
+  color: var(--purple-primary);
+}
+
+.cx-port-filter.is-active {
+  background: linear-gradient(135deg, var(--purple-primary), var(--violet-electric));
+  border-color: transparent;
+  color: var(--white);
+  box-shadow: 0 8px 20px rgba(81, 37, 184, 0.26);
+}
+
+.cx-port-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.cx-port-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 18px 40px -26px rgba(41, 38, 51, 0.16);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cx-port-card:nth-child(even) {
+  background:
+    radial-gradient(320px 260px at 100% 0%, rgba(129, 82, 245, 0.22), transparent 70%),
+    var(--charcoal);
+  border-color: rgba(129, 82, 245, 0.26);
+  color: var(--white);
+}
+
+.cx-port-card:hover {
+  border-color: var(--violet-electric);
+  box-shadow: 0 26px 56px -22px rgba(81, 37, 184, 0.3);
+  transform: translateY(-4px);
+}
+
+.cx-port-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cx-port-cat {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--lavender-soft);
+  color: var(--purple-dark);
+  font-weight: 600;
+}
+
+.cx-port-card:nth-child(even) .cx-port-cat {
+  background: rgba(129, 82, 245, 0.26);
+  color: var(--lavender-soft);
+}
+
+.cx-port-num {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--slate);
+}
+
+.cx-port-card:nth-child(even) .cx-port-num {
+  color: var(--lavender-soft);
+}
+
+.cx-port-card h2 {
+  margin: 4px 0 0;
+  font-family: var(--display);
+  font-size: 28px;
+  color: var(--charcoal);
+}
+
+.cx-port-card:nth-child(even) h2 {
+  color: var(--white);
+}
+
+.cx-port-sub {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 20px;
+  color: var(--purple-primary);
+}
+
+.cx-port-card:nth-child(even) .cx-port-sub {
+  color: var(--violet-electric);
+}
+
+.cx-port-overview {
+  margin: 4px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--slate);
+}
+
+.cx-port-card:nth-child(even) .cx-port-overview {
+  color: var(--lavender-soft);
+}
+
+.cx-port-sol {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cx-port-card:nth-child(even) .cx-port-sol {
+  border-top-color: rgba(234, 227, 255, 0.16);
+}
+
+.cx-port-sol li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--charcoal);
+}
+
+.cx-port-card:nth-child(even) .cx-port-sol li {
+  color: var(--white);
+}
+
+.cx-port-sol li svg {
+  color: var(--purple-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.cx-port-card:nth-child(even) .cx-port-sol li svg {
+  color: var(--violet-electric);
+}
+
+.cx-port-tech {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cx-port-tech span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--light-grey);
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--charcoal);
+}
+
+.cx-port-card:nth-child(even) .cx-port-tech span {
+  background: rgba(129, 82, 245, 0.18);
+  border-color: rgba(234, 227, 255, 0.24);
+  color: var(--white);
+}
+
+.cx-port-cta {
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media (max-width: 900px) {
+  .cx-port-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cx-port-card {
+    padding: 24px 20px;
+    border-radius: 22px;
+  }
+
+  .cx-port-card h2 {
+    font-size: clamp(22px, 6.2vw, 28px);
+  }
+
+  .cx-port-filter {
+    height: auto;
+    min-height: 40px;
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}

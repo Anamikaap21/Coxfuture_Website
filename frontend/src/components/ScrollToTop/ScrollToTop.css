@@ -1,0 +1,31 @@
+.cx-back-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 900;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: 1px solid rgba(234, 227, 255, 0.45);
+  background: linear-gradient(135deg, var(--purple-primary), var(--violet-electric));
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 30px rgba(53, 20, 119, 0.36);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.cx-back-top:hover {
+  background: linear-gradient(135deg, var(--purple-dark), var(--purple-primary));
+  border-color: var(--white);
+}
+
+@media (max-width: 600px) {
+  .cx-back-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}

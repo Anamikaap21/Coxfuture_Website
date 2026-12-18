@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#12121A"/>
+  <circle cx="200" cy="175" r="78" fill="#7C3AED" fill-opacity="0.28" stroke="#06B6D4" stroke-width="2"/>
+  <path d="M90 420 C90 325 140 285 200 285 C260 285 310 325 310 420" fill="#171722" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <text x="200" y="192" text-anchor="middle" fill="#F5F5F7" font-family="sans-serif" font-size="48" font-weight="bold">SM</text>
+</svg>
