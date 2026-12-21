@@ -7,7 +7,7 @@ export default function NotFound() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">404 · PAGE NOT FOUND</span>
           <h1>
-            This Page Doesn&apos;t
+            This Page Doesn&apos;t{' '}
             <span className="cx-it">Exist Yet.</span>
           </h1>
           <p>

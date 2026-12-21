@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { motion, AnimatePresence, useInView } from "framer-motion";
 import {
   HeartPulse,
@@ -27,7 +27,7 @@ import ProcessSection from "../components/ProcessSection/ProcessSection";
 import Testimonials from "../components/Testimonials/Testimonials";
 import ContactForm from "../components/ContactForm/ContactForm";
 import { Button } from "../components/Buttons/Button";
-import { SERVICES } from "../data/services";
+import { PRIORITIZED_SERVICES } from "../data/services";
 import { INDUSTRIES } from "../data/industries";
 import { COMPANY_INFO } from "../data/company";
 import { COMPANY_STATS } from "../data/stats";
@@ -112,11 +112,11 @@ export default function Home() {
               </h2>
             </div>
             <p className="cx-intro-copy">
-              Headquartered in Sector 63, Noida,{" "}
-              <strong>{COMPANY_INFO.name}</strong> partners with startups,
-              growing businesses, and enterprises to design, engineer, and scale
-              custom software, web platforms, mobile apps, cloud infrastructure,
-              and practical AI systems.
+              Based in Noida Sector 63, <strong>{COMPANY_INFO.name}</strong> is a
+              software development company focused on website development and
+              mobile app development. We work with clients across India and
+              accept projects from international clients. SEO and Meta Ads are
+              secondary services.
             </p>
           </div>
 
@@ -154,13 +154,13 @@ export default function Home() {
             </div>
             <p className="cx-head-p">
               End-to-end engineering and growth services designed to help
-              businesses build, modernize, and scale their digital
+              businesses build, modernize and scale their digital
               infrastructure.
             </p>
           </div>
 
           <div className="cx-services-grid">
-            {SERVICES.map((service, idx) => (
+            {PRIORITIZED_SERVICES.map((service, idx) => (
               <ServiceCard key={service.slug} service={service} index={idx} />
             ))}
           </div>
@@ -192,7 +192,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="cx-head-p">
-              Domain-aware software, mobile apps, and automation tailored to the
+              Domain-aware software, mobile apps and automation tailored to the
               real operational demands of diverse industries.
             </p>
           </div>
@@ -288,7 +288,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="cx-head-p light">
-              Consistent engineering delivery from our Noida studio for startups, SMBs, and
+              Consistent engineering delivery from our Noida studio for startups, SMBs and
               growing enterprises.
             </p>
           </div>
@@ -478,7 +478,7 @@ export default function Home() {
             </div>
             <p className="cx-head-p">
               Common questions about our custom software development services,
-              pricing, timelines, and engagement models.
+              pricing, timelines and engagement models.
             </p>
           </div>
 

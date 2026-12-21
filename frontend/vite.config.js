@@ -6,6 +6,9 @@ export default defineConfig({
   css: {
     postcss: {},
   },
+  build: {
+    cssCodeSplit: false,
+  },
   server: {
     port: 5173,
     open: false,

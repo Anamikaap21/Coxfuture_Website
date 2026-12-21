@@ -21,12 +21,12 @@ export default function Portfolio() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">PORTFOLIO &amp; CASE STUDIES</span>
           <h1>
-            Innovation
+            Innovation{' '}
             <span className="cx-it">Gallery.</span>
           </h1>
           <p>
             We turn ideas into impactful digital experiences — combining thoughtful design,
-            reliable architecture, and business-focused engineering.
+            reliable architecture and business-focused engineering.
           </p>
         </div>
       </section>

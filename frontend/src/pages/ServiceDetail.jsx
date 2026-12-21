@@ -1,8 +1,9 @@
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router';
 import { ArrowLeft, CheckCircle2, Layers } from 'lucide-react';
-import { SERVICES } from '../data/services';
+import { SERVICES, PRIORITIZED_SERVICES } from '../data/services';
 import ContactForm from '../components/ContactForm/ContactForm';
 import { Button } from '../components/Buttons/Button';
+import NotFound from './NotFound';
 import './ServiceDetail.css';
 
 export default function ServiceDetail() {
@@ -10,10 +11,10 @@ export default function ServiceDetail() {
   const service = SERVICES.find((s) => s.slug === slug);
 
   if (!service) {
-    return <Navigate to="/services" replace />;
+    return <NotFound />;
   }
 
-  const otherServices = SERVICES.filter((s) => s.slug !== slug);
+  const otherServices = PRIORITIZED_SERVICES.filter((s) => s.slug !== slug);
 
   return (
     <main id="main-content" className="cx-page">
@@ -26,10 +27,7 @@ export default function ServiceDetail() {
           <span className="cx-eyebrow light">
             SERVICE {service.number} · {service.badge.toUpperCase()}
           </span>
-          <h1>
-            {service.title}
-            <span className="cx-it">Built for Scale.</span>
-          </h1>
+          <h1>{service.h1 || service.title}</h1>
           <p>{service.overview}</p>
 
           <div className="cx-sd-hero-pills">
@@ -78,7 +76,7 @@ export default function ServiceDetail() {
               <span className="cx-eyebrow">REQUEST A PROPOSAL</span>
               <h3 className="cx-sd-form-title">Discuss {service.shortTitle}</h3>
               <p className="cx-sd-form-sub">
-                Share your goals and our specialists will respond with a tailored plan.
+                Share your goals to start a conversation about project requirements and next steps.
               </p>
               <ContactForm
                 defaultService={service.title}

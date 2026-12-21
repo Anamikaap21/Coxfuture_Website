@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown, Menu, X, ArrowRight, Phone, Mail } from 'lucide-react';
 import { COMPANY_INFO } from '../../data/company';
-import { SERVICES } from '../../data/services';
+import { PRIORITIZED_SERVICES } from '../../data/services';
 import { INDUSTRIES } from '../../data/industries';
 import { useScrollPosition } from '../../hooks/useScrollPosition';
 import './Navbar.css';
@@ -79,14 +79,14 @@ export default function Navbar() {
           <nav className="cx-nav-links" aria-label="Main navigation">
             <ul>
               <li>
-                <NavLink
+                <Link
                   to="/"
-                  end
                   onClick={handleHomeClick}
-                  className={({ isActive }) => `cx-nav-link ${isActive ? 'is-active' : ''}`}
+                  aria-current={location.pathname === '/' ? 'page' : undefined}
+                  className={`cx-nav-link ${location.pathname === '/' ? 'is-active' : ''}`}
                 >
                   Home
-                </NavLink>
+                </Link>
               </li>
 
               <li
@@ -114,7 +114,7 @@ export default function Navbar() {
                       className="cx-mega-menu"
                     >
                       <div className="cx-mega-grid">
-                        {SERVICES.map((svc) => (
+                        {PRIORITIZED_SERVICES.map((svc) => (
                           <Link
                             key={svc.slug}
                             to={`/services/${svc.slug}`}
@@ -253,14 +253,14 @@ export default function Navbar() {
             className="cx-mobile-drawer"
           >
             <div className="cx-mobile-inner">
-              <NavLink
+              <Link
                 to="/"
-                end
                 onClick={handleHomeClick}
-                className={({ isActive }) => `cx-mobile-link ${isActive ? 'is-active' : ''}`}
+                aria-current={location.pathname === '/' ? 'page' : undefined}
+                className={`cx-mobile-link ${location.pathname === '/' ? 'is-active' : ''}`}
               >
                 Home
-              </NavLink>
+              </Link>
 
               <div className="cx-mobile-group">
                 <button
@@ -288,7 +288,7 @@ export default function Navbar() {
                       <Link to="/services" className="cx-mobile-sub-all">
                         All Services
                       </Link>
-                      {SERVICES.map((svc) => (
+                      {PRIORITIZED_SERVICES.map((svc) => (
                         <Link key={svc.slug} to={`/services/${svc.slug}`}>
                           {svc.number} · {svc.title}
                         </Link>

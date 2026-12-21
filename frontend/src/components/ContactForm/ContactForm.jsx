@@ -365,7 +365,7 @@ export default function ContactForm({ defaultService = '', sourcePage = 'contact
             name="projectDescription"
             rows={5}
             maxLength={DESCRIPTION_MAX}
-            placeholder="Share your goals, key features, timeline, and any technical preferences (min. 20 characters)..."
+            placeholder="Share your goals, key features, timeline and any technical preferences (min. 20 characters)..."
             value={form.projectDescription}
             onChange={handleChange}
             onBlur={handleBlur}

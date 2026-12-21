@@ -10,12 +10,13 @@ export default function Contact() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">CONTACT COXFUTURE TECHNOLOGIES</span>
           <h1>
-            Start a Conversation
-            <span className="cx-it">With Us.</span>
+            Contact CoxFuture Technologies{' '}
+            <span className="cx-it">in Noida.</span>
           </h1>
           <p>
-            Share your project vision, technical scope, or business challenge. Our team in Sector 63,
-            Noida reviews every enquiry carefully and responds promptly.
+            Share your project goals with our Noida-based team. CoxFuture accepts website and app
+            development enquiries from across India and internationally, along with SEO and Meta Ads
+            enquiries.
           </p>
         </div>
       </section>

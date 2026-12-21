@@ -8,10 +8,10 @@ export function PrivacyPolicy() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">LEGAL</span>
           <h1>
-            Privacy
+            Privacy{' '}
             <span className="cx-it">Policy.</span>
           </h1>
-          <p>How {COMPANY_INFO.name} collects, protects, and handles enquiry information.</p>
+          <p>How {COMPANY_INFO.name} collects, protects and handles enquiry information.</p>
         </div>
       </section>
 
@@ -19,7 +19,7 @@ export function PrivacyPolicy() {
         <h2>Information We Collect</h2>
         <p>
           When you submit a project enquiry through our website contact form, we collect your name,
-          email address, phone number, selected service interest, and project message solely to
+          email address, phone number, selected service interest and project message solely to
           respond to your request and evaluate your project scope.
         </p>
         <h2>How We Use Your Data</h2>
@@ -48,7 +48,7 @@ export function TermsOfService() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">LEGAL</span>
           <h1>
-            Terms of
+            Terms of{' '}
             <span className="cx-it">Service.</span>
           </h1>
           <p>General terms governing the use of the {COMPANY_INFO.name} website.</p>
@@ -59,13 +59,13 @@ export function TermsOfService() {
         <h2>Scope &amp; Engagement</h2>
         <p>
           Information presented on this website describes the software engineering, mobile, cloud,
-          cybersecurity, AI/ML, and analytics services offered by {COMPANY_INFO.name}. All
+          cybersecurity, AI/ML and analytics services offered by {COMPANY_INFO.name}. All
           commercial engagements are governed by mutually executed project agreements and statements
           of work.
         </p>
         <h2>Intellectual Property</h2>
         <p>
-          All CoxFuture trademarks, logos, and original content on this website remain the property
+          All CoxFuture trademarks, logos and original content on this website remain the property
           of {COMPANY_INFO.name}.
         </p>
         <h2>Contact</h2>
@@ -97,11 +97,11 @@ export function Careers() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">CAREERS AT COXFUTURE</span>
           <h1>
-            Build the Future
+            Build the Future{' '}
             <span className="cx-it">With CoxFuture.</span>
           </h1>
           <p>
-            We&apos;re always looking for sharp engineers, thoughtful designers, and product-minded
+            We&apos;re always looking for sharp engineers, thoughtful designers and product-minded
             people who care about what they build.
           </p>
         </div>

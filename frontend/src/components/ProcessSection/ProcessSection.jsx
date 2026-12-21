@@ -20,7 +20,7 @@ export default function ProcessSection() {
           </div>
           <p className="cx-head-p light">
             A transparent, eight-stage engineering workflow ensuring architectural clarity,
-            predictable sprints, and long-term reliability.
+            predictable sprints and long-term reliability.
           </p>
         </div>
 

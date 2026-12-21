@@ -19,7 +19,7 @@ export default function AboutDeliveryTimeline() {
             </h2>
           </div>
           <p className="cx-head-p light">
-            A structured six-stage workflow that keeps scope clear, quality verifiable, and every
+            A structured six-stage workflow that keeps scope clear, quality verifiable and every
             release aligned with your business goals.
           </p>
         </div>

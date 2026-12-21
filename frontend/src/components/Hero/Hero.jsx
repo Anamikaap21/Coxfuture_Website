@@ -65,11 +65,11 @@ export default function Hero() {
             animate="visible"
           >
             <motion.span variants={itemVariants} className="cx-hero-kicker">
-              COXFUTURE TECHNOLOGIES · NOIDA, INDIA
+              COXFUTURE TECHNOLOGIES · NOIDA SECTOR 63
             </motion.span>
 
             <motion.h1 variants={itemVariants}>
-              {COMPANY_INFO.heroHeadlineMain}
+              {COMPANY_INFO.heroHeadlineMain}{" "}
               <span className="cx-hero-it">{COMPANY_INFO.heroHeadlineAccent}</span>
             </motion.h1>
 

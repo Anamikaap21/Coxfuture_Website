@@ -3,14 +3,14 @@ export const COMPANY_INFO = {
   shortName: "CoxFuture",
   logo: "/images/coxfuture-logo.webp",
   tagline: "Building Tomorrow's Technology Today.",
-  heroHeadlineMain: "Building Digital Experiences",
-  heroHeadlineAccent: "That Move Businesses Forward.",
+  heroHeadlineMain: "Building Digital Experiences That",
+  heroHeadlineAccent: "Move Businesses Forward.",
   heroDescription:
-    "CoxFuture transforms business ideas into powerful digital products through custom software development, web and mobile applications, AI-powered solutions, and scalable technology.",
+    "Based in Noida, CoxFuture builds websites and mobile apps for businesses across India and accepts projects from international clients. SEO and Meta Ads are secondary services.",
   aboutHeadingMain: "Building Tomorrow's",
   aboutHeadingAccent: "Technology Today.",
   aboutDescription:
-    "We help businesses turn ideas into reliable digital solutions through web development, custom software, mobile apps, AI and digital growth services. Our goal is to build technology that solves real business challenges, improves customer experiences and supports long-term growth.",
+    "Based in Noida, CoxFuture Technologies focuses on website and mobile app development for clients across India and internationally. SEO and Meta Ads are secondary services. Project scope is discussed around each business's requirements.",
   address: {
     line1: "LG-05, Dallas 1 Business Park, H-202, H Block",
     line2: "Sector 63, Noida, Uttar Pradesh 201309",
@@ -46,19 +46,19 @@ export const COMPANY_INFO = {
       label: "Our Mission",
       title: "Deliver innovative solutions that exceed expectations",
       detail:
-        "Empowering businesses with secure, scalable, and intelligent technology solutions built around real workflows and user-first design.",
+        "Empowering businesses with secure, scalable and intelligent technology solutions built around real workflows and user-first design.",
     },
     {
       label: "Our Vision",
       title: "Lead the digital transformation revolution globally",
       detail:
-        "Architecting the future of digital commerce and enterprise engineering with clean code, dependable architecture, and measurable business value.",
+        "Architecting the future of digital commerce and enterprise engineering with clean code, dependable architecture and measurable business value.",
     },
     {
       label: "Our Values",
-      title: "Innovation, integrity, and customer-centricity",
+      title: "Innovation, integrity and customer-centricity",
       detail:
-        "Transparent communication, full ownership from wireframe to launch, and long-term partnership with every client we serve.",
+        "Transparent communication, full ownership from wireframe to launch and long-term partnership with every client we serve.",
     },
   ],
   leadership: [
@@ -66,7 +66,7 @@ export const COMPANY_INFO = {
       name: "Manish Chaudhary",
       role: "Founder & Chairman",
       image: "/images/founder.jpeg",
-      bio: "Leading the company with a strong commitment to innovation, excellence, and digital transformation. Under his leadership, CoxFuture has successfully delivered web, mobile, e-commerce, AI, and enterprise solutions across diverse industries.",
+      bio: "Leading the company with a strong commitment to innovation, excellence and digital transformation. Under his leadership, CoxFuture has successfully delivered web, mobile, e-commerce, AI and enterprise solutions across diverse industries.",
       socials: [
         {
           id: "instagram",
@@ -93,20 +93,21 @@ export const COMPANY_INFO = {
       video: {
         title: "A Video by Our Founder",
         description:
-          "A message from our Founder & Chairman on our vision, innovation, and journey towards building tomorrow's technology.",
+          "A message from our Founder & Chairman on our vision, innovation and journey towards building tomorrow's technology.",
         src: "/videos/founder-video.mp4",
         poster: "/images/founder.jpeg",
       },
     },
   ],
   capabilities: [
+    "Website Development",
+    "Mobile App Development",
     "Custom Software Engineering",
-    "Web & SaaS Platforms",
-    "Native & Cross-Platform Mobile",
+    "SEO Services",
+    "Meta Ads",
     "Cloud Migration & DevOps",
     "Applied AI & Machine Learning",
     "Cybersecurity & Compliance",
     "Business Intelligence & Analytics",
-    "Agile 2-Week Sprint Delivery",
   ],
 };

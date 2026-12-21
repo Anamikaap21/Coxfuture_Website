@@ -1,7 +1,7 @@
 import ServiceCard from '../components/ServiceCard/ServiceCard';
 import ProcessSection from '../components/ProcessSection/ProcessSection';
 import { Button } from '../components/Buttons/Button';
-import { SERVICES } from '../data/services';
+import { PRIORITIZED_SERVICES } from '../data/services';
 import './Services.css';
 
 export default function Services() {
@@ -11,12 +11,13 @@ export default function Services() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">OUR SERVICES</span>
           <h1>
-            Digital Solutions Built
-            <span className="cx-it">Around Your Business.</span>
+            Software Development Services{' '}
+            <span className="cx-it">in Noida.</span>
           </h1>
           <p>
-            From custom software and cloud modernization to mobile apps, AI/ML, cybersecurity, and
-            data analytics—explore dedicated engineering capabilities tailored to your goals.
+            Explore website and mobile app development first, followed by custom software and
+            other engineering services. CoxFuture is based in Noida and accepts projects across
+            India and internationally.
           </p>
         </div>
       </section>
@@ -24,7 +25,7 @@ export default function Services() {
       <section className="cx-band cx-band-grey">
         <div className="cx-container">
           <div className="cx-services-grid">
-            {SERVICES.map((service, idx) => (
+            {PRIORITIZED_SERVICES.map((service, idx) => (
               <ServiceCard key={service.slug} service={service} index={idx} />
             ))}
           </div>
@@ -43,7 +44,7 @@ export default function Services() {
             </h2>
             <p>
               Tell us what you are building and our engineering leads will prepare a clear scope,
-              stack recommendation, and delivery roadmap.
+              stack recommendation and delivery roadmap.
             </p>
           </div>
           <div className="cx-final-ctas">

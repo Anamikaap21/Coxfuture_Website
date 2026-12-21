@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { ArrowUp, MapPin, Phone, Mail, ExternalLink } from 'lucide-react';
 import { COMPANY_INFO } from '../../data/company';
 import './Footer.css';
@@ -27,8 +27,9 @@ export default function Footer() {
               />
             </Link>
             <p className="cx-footer-desc">
-              {COMPANY_INFO.tagline} Custom software, web applications, mobile apps, cloud,
-              cybersecurity, and AI solutions engineered in Noida for growing businesses worldwide.
+              {COMPANY_INFO.tagline} Based in Noida, CoxFuture focuses on website and mobile app
+              development for clients across India and internationally. SEO and Meta Ads are
+              secondary services.
             </p>
             <div className="cx-footer-socials">
               {COMPANY_INFO.socials.map((soc) => (
@@ -69,15 +70,15 @@ export default function Footer() {
               <h4>SERVICES</h4>
               <ul>
                 <li>
-                  <Link to="/services/custom-software-development">
-                    Custom Software Development
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/services/custom-software-development">Web Development</Link>
+                  <Link to="/services/web-development">Website Development</Link>
                 </li>
                 <li>
                   <Link to="/services/mobile-app-development">Mobile App Development</Link>
+                </li>
+                <li>
+                  <Link to="/services/custom-software-development">
+                    Custom Software Development
+                  </Link>
                 </li>
                 <li>
                   <Link to="/services/ai-machine-learning">AI &amp; Machine Learning</Link>

@@ -8,7 +8,7 @@ export const TESTIMONIALS = [
     location: 'India',
     avatar: '/images/rahul_sharma.webp',
     quote:
-      'The team at CoxFuture was very easy to work with. They listened to our ideas, suggested improvements where needed, and delivered a clean and reliable solution. Overall, a great experience.',
+      'The team at CoxFuture was very easy to work with. They listened to our ideas, suggested improvements where needed and delivered a clean and reliable solution. Overall, a great experience.',
   },
   {
     id: 'simran-arora',
@@ -19,7 +19,7 @@ export const TESTIMONIALS = [
     location: 'Amritsar, Punjab',
     avatar: '/images/simran.webp',
     quote:
-      'We had a few changes during the development process, but the CoxFuture team handled them without any hassle. Communication was good, and they were always available when we needed help.',
+      'We had a few changes during the development process, but the CoxFuture team handled them without any hassle. Communication was good and they were always available when we needed help.',
   },
   {
     id: 'rk-sagar',

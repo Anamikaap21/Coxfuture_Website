@@ -5,7 +5,7 @@ export const PROCESS_STEPS = [
     phase: 'Discovery',
     shortDetail: 'Define business model and goals',
     description:
-      'We align on your business objectives, user workflows, technical constraints, and success criteria to eliminate ambiguity early.',
+      'We align on your business objectives, user workflows, technical constraints and success criteria to eliminate ambiguity early.',
   },
   {
     number: '02',
@@ -13,7 +13,7 @@ export const PROCESS_STEPS = [
     phase: 'Architecture',
     shortDetail: 'Wireframes and product structure',
     description:
-      'We map system architecture, data models, sprint milestones, and product structure so timelines and deliverables stay predictable.',
+      'We map system architecture, data models, sprint milestones and product structure so timelines and deliverables stay predictable.',
   },
   {
     number: '03',
@@ -21,7 +21,7 @@ export const PROCESS_STEPS = [
     phase: 'Experience',
     shortDetail: 'Intuitive interfaces & prototypes',
     description:
-      'Interactive wireframes and high-craft visual design systems crafted around clarity, accessibility, and user conversion.',
+      'Interactive wireframes and high-craft visual design systems crafted around clarity, accessibility and user conversion.',
   },
   {
     number: '04',
@@ -29,7 +29,7 @@ export const PROCESS_STEPS = [
     phase: 'Engineering',
     shortDetail: 'Build app and backend system',
     description:
-      'Clean, modular frontend, backend, and mobile engineering delivered in transparent 2-week agile sprints with regular demos.',
+      'Frontend, backend and mobile work is planned around the agreed requirements, milestones and review process.',
   },
   {
     number: '05',
@@ -37,7 +37,7 @@ export const PROCESS_STEPS = [
     phase: 'Connectivity',
     shortDetail: 'Payments and APIs setup',
     description:
-      'Seamless connection of payment gateways, third-party APIs, cloud services, CRM/ERP connectors, and analytics telemetry.',
+      'Seamless connection of payment gateways, third-party APIs, cloud services, CRM/ERP connectors and analytics telemetry.',
   },
   {
     number: '06',
@@ -45,7 +45,7 @@ export const PROCESS_STEPS = [
     phase: 'Quality',
     shortDetail: 'Quality and performance check',
     description:
-      'Rigorous functional, cross-device, security, and load testing to ensure rock-solid stability before production release.',
+      'Rigorous functional, cross-device, security and load testing to ensure rock-solid stability before production release.',
   },
   {
     number: '07',
@@ -53,7 +53,7 @@ export const PROCESS_STEPS = [
     phase: 'Deployment',
     shortDetail: 'Deploy and go live',
     description:
-      'Zero-downtime cloud deployment, CI/CD release verification, domain/SSL setup, and smooth transition to live users.',
+      'Release planning, deployment responsibilities and transition requirements are agreed for each project.',
   },
   {
     number: '08',
@@ -61,6 +61,6 @@ export const PROCESS_STEPS = [
     phase: 'Evolution',
     shortDetail: 'Maintenance & optimization',
     description:
-      'Proactive post-launch monitoring, security updates, performance tuning, and feature iterations with 30–90 days initial support.',
+      'Post-launch support and maintenance options are defined in the project scope.',
   },
 ];

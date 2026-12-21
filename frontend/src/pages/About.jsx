@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
@@ -105,15 +105,14 @@ export default function About() {
             </motion.span>
 
             <motion.h1 variants={heroFadeUp}>
-              Engineering technology behind
-              <span className="cx-ab-hero-it">your next digital transformation.</span>
+              About CoxFuture Technologies
+              <span className="cx-ab-hero-it">Based in Noida, India.</span>
             </motion.h1>
 
             <motion.p variants={heroFadeUp} className="cx-ab-hero-desc">
-              CoxFuture Technologies builds innovative digital solutions that help businesses turn
-              ideas into impactful products. From custom software and web applications to
-              AI-powered platforms and scalable enterprise systems, we engineer technology that
-              moves businesses forward.
+              CoxFuture Technologies is based in Noida, Uttar Pradesh. Its primary focus is website
+              and mobile app development for clients across India and internationally, with SEO and
+              Meta Ads as secondary services.
             </motion.p>
 
             <motion.div variants={heroFadeUp} className="cx-ab-hero-actions">
@@ -191,7 +190,7 @@ export default function About() {
               </h2>
             </div>
             <p className="cx-head-p">
-              Explore where we operate, what we engineer, our official leadership, and how we
+              Explore where we operate, what we engineer, our official leadership and how we
               partner with growing organizations.
             </p>
           </div>
@@ -314,7 +313,7 @@ export default function About() {
               <div className="cx-ab-model-item">
                 <span>01 · ENGAGEMENT</span>
                 <strong>Fixed Cost Model</strong>
-                <p>Defined scopes, predictable milestones, and transparent deliverables.</p>
+                <p>Defined scopes, predictable milestones and transparent deliverables.</p>
               </div>
               <div className="cx-ab-model-item">
                 <span>02 · ENGAGEMENT</span>
@@ -416,8 +415,8 @@ export default function About() {
               </h2>
             </div>
             <p className="cx-head-p">
-              Our mission, vision, and four core commitments guide how we communicate, architect
-              software, and stand behind every product we deliver.
+              Our mission, vision and four core commitments guide how we communicate, architect
+              software and stand behind every product we deliver.
             </p>
           </div>
 
@@ -469,7 +468,7 @@ export default function About() {
               </h2>
             </div>
             <p className="cx-head-p">
-              Leadership built on innovation, commitment, and a vision for meaningful digital
+              Leadership built on innovation, commitment and a vision for meaningful digital
               transformation.
             </p>
           </div>

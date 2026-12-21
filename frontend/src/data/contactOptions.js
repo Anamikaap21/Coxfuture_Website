@@ -6,6 +6,7 @@ export const INTERESTED_IN_OPTIONS = [
   'AI & Machine Learning',
   'Digital Marketing',
   'SEO Services',
+  'Meta Ads',
   'E-commerce Development',
   'Cloud Solutions',
   'Other',
@@ -24,11 +25,13 @@ export const PROJECT_BUDGET_OPTIONS = [
 
 const SERVICE_ALIAS_MAP = {
   'Custom Software Development': 'Software Development',
+  'Web Development': 'Website Development',
   'Cloud Solutions': 'Cloud Solutions',
   'AI & Machine Learning': 'AI & Machine Learning',
   'Mobile App Development': 'Mobile App Development',
   'Website Development': 'Website Development',
   'SEO & Digital Marketing': 'Digital Marketing',
+  'Meta Ads': 'Meta Ads',
   Cybersecurity: 'Other',
   'Data Analytics': 'Other',
 };

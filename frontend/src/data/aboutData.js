@@ -3,14 +3,14 @@ export const DELIVERY_APPROACH = [
     number: '01',
     title: 'Discovery',
     description:
-      "Understand the client's business, requirements, goals, and challenges.",
+      "Understand the client's business, requirements, goals and challenges.",
     tag: 'Business Alignment',
   },
   {
     number: '02',
     title: 'Strategy & Planning',
     description:
-      'Define project scope, technology stack, architecture, and delivery roadmap.',
+      'Define project scope, technology stack, architecture and delivery roadmap.',
     tag: 'Technical Blueprint',
   },
   {
@@ -24,7 +24,7 @@ export const DELIVERY_APPROACH = [
     number: '04',
     title: 'Testing & Integration',
     description:
-      'Ensure performance, reliability, quality, and security.',
+      'Ensure performance, reliability, quality and security.',
     tag: 'Quality Assurance',
   },
   {
@@ -38,7 +38,7 @@ export const DELIVERY_APPROACH = [
     number: '06',
     title: 'Continuous Support',
     description:
-      'Provide ongoing improvements, maintenance, and technical support.',
+      'Provide ongoing improvements, maintenance and technical support.',
     tag: 'Long-Term Care',
   },
 ];
@@ -50,7 +50,7 @@ export const ABOUT_CAPABILITIES = [
     icon: 'Code2',
     summary: 'Bespoke applications engineered around your exact operational workflows.',
     detail:
-      'Modular backend services, clean REST APIs, ERP/CRM integrations, and long-term maintainable codebases built for scale.',
+      'Modular backend services, clean REST APIs, ERP/CRM integrations and long-term maintainable codebases built for scale.',
     link: '/services/custom-software-development',
     tags: ['React.js', 'Node.js', 'APIs'],
   },
@@ -60,7 +60,7 @@ export const ABOUT_CAPABILITIES = [
     icon: 'Layers',
     summary: 'Multi-tenant SaaS products and high-performance web applications.',
     detail:
-      'Role-based access control, subscription workflows, responsive interfaces, and SEO-friendly technical architecture.',
+      'Role-based access control, subscription workflows, responsive interfaces and SEO-friendly technical architecture.',
     link: '/services/custom-software-development',
     tags: ['SaaS', 'Dashboards', 'MERN'],
   },
@@ -70,7 +70,7 @@ export const ABOUT_CAPABILITIES = [
     icon: 'Smartphone',
     summary: 'Fluid mobile applications across Android and iOS ecosystems.',
     detail:
-      'Consumer and workforce mobile apps crafted with React Native, Flutter, Swift, and Kotlin with real-time sync.',
+      'Consumer and workforce mobile apps crafted with React Native, Flutter, Swift and Kotlin with real-time sync.',
     link: '/services/mobile-app-development',
     tags: ['React Native', 'Flutter', 'iOS / Android'],
   },
@@ -80,7 +80,7 @@ export const ABOUT_CAPABILITIES = [
     icon: 'Cloud',
     summary: 'Resilient cloud infrastructure and automated CI/CD release pipelines.',
     detail:
-      'Containerized workloads, high-availability clusters, and zero-downtime migrations across AWS, Azure, and Google Cloud.',
+      'Containerized workloads, high-availability clusters and zero-downtime migrations across AWS, Azure and Google Cloud.',
     link: '/services/cloud-solutions',
     tags: ['AWS', 'Azure', 'CI/CD'],
   },
@@ -88,9 +88,9 @@ export const ABOUT_CAPABILITIES = [
     number: '05',
     title: 'Applied AI & Machine Learning',
     icon: 'BrainCircuit',
-    summary: 'Practical automation, NLP assistants, and predictive modeling.',
+    summary: 'Practical automation, NLP assistants and predictive modeling.',
     detail:
-      'Intelligent chatbots, forecasting engines, and computer vision workflows integrated directly into your business products.',
+      'Intelligent chatbots, forecasting engines and computer vision workflows integrated directly into your business products.',
     link: '/services/ai-machine-learning',
     tags: ['NLP', 'Predictive AI', 'Automation'],
   },
@@ -98,9 +98,9 @@ export const ABOUT_CAPABILITIES = [
     number: '06',
     title: 'Cybersecurity & Compliance',
     icon: 'ShieldCheck',
-    summary: 'Proactive security audits, penetration testing, and data protection.',
+    summary: 'Proactive security audits, penetration testing and data protection.',
     detail:
-      'Vulnerability assessments, firewall hardening, encrypted storage, and OWASP-aligned application governance.',
+      'Vulnerability assessments, firewall hardening, encrypted storage and OWASP-aligned application governance.',
     link: '/services/cybersecurity',
     tags: ['Security Audits', 'Pen Testing', 'OWASP'],
   },
@@ -120,7 +120,7 @@ export const ABOUT_CAPABILITIES = [
     icon: 'GitBranch',
     summary: 'Transparent iterative releases with continuous client feedback.',
     detail:
-      'Structured sprint demos, clear milestone tracking, and predictable collaboration from kickoff to post-launch care.',
+      'Structured sprint demos, clear milestone tracking and predictable collaboration from kickoff to post-launch care.',
     link: '/services',
     tags: ['2-Week Sprints', 'Demos', 'Support'],
   },
@@ -133,7 +133,7 @@ export const JOURNEY_CHAPTERS = [
     kicker: 'PRINCIPLE 01 · CLARITY FIRST',
     headline: 'Every product begins with the problem.',
     description:
-      'Before writing a single line of code, we immerse ourselves in your business model, user pain points, and commercial objectives so technology solves real challenges.',
+      'Before writing a single line of code, we immerse ourselves in your business model, user pain points and commercial objectives so technology solves real challenges.',
     highlights: ['Stakeholder Discovery', 'Workflow Mapping', 'Clear Scope'],
     visualLabel: 'DISCOVERY & ALIGNMENT',
     visualTag: '01',
@@ -155,7 +155,7 @@ export const JOURNEY_CHAPTERS = [
     kicker: 'PRINCIPLE 03 · CLEAN ENGINEERING',
     headline: 'Built cleanly to grow with your users.',
     description:
-      'From custom software and SaaS platforms to cloud infrastructure and AI integrations, our engineering prioritizes security, modularity, and dependable performance.',
+      'From custom software and SaaS platforms to cloud infrastructure and AI integrations, our engineering prioritizes security, modularity and dependable performance.',
     highlights: ['Modern Stacks', 'API Integrations', 'Security Audits'],
     visualLabel: 'FULL-CYCLE ENGINEERING',
     visualTag: '03',
@@ -166,7 +166,7 @@ export const JOURNEY_CHAPTERS = [
     kicker: 'PRINCIPLE 04 · MEASURABLE OUTCOMES',
     headline: 'Technology that moves businesses forward.',
     description:
-      'Quality over quantity guides every release. Through agile sprints, rigorous testing, and smooth deployment, we ship digital products ready for real-world adoption.',
+      'Quality over quantity guides every release. Through agile sprints, rigorous testing and smooth deployment, we ship digital products ready for real-world adoption.',
     highlights: ['2-Week Sprints', 'QA Verification', 'Reliable Launches'],
     visualLabel: 'OUTCOME-DRIVEN DELIVERY',
     visualTag: '04',
@@ -177,7 +177,7 @@ export const JOURNEY_CHAPTERS = [
     kicker: 'PRINCIPLE 05 · BEYOND LAUNCH',
     headline: 'Standing beside your product as it evolves.',
     description:
-      'Our engagement does not end at deployment. We support clients with ongoing maintenance, performance tuning, security updates, and new feature iterations.',
+      'Our engagement does not end at deployment. We support clients with ongoing maintenance, performance tuning, security updates and new feature iterations.',
     highlights: ['Post-Launch Support', 'System Upgrades', 'Trusted Collaboration'],
     visualLabel: 'CONTINUOUS PARTNERSHIP',
     visualTag: '05',
@@ -195,7 +195,7 @@ export const COMPANY_PROMISES = [
     number: '02',
     title: 'Integrity & Transparency',
     description:
-      'We believe in honest communication, clear expectations, and dependable partnerships.',
+      'We believe in honest communication, clear expectations and dependable partnerships.',
   },
   {
     number: '03',
@@ -207,6 +207,6 @@ export const COMPANY_PROMISES = [
     number: '04',
     title: 'Quality & Ownership',
     description:
-      'We take responsibility for building secure, reliable, scalable, and maintainable digital solutions.',
+      'We take responsibility for building secure, reliable, scalable and maintainable digital solutions.',
   },
 ];

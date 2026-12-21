@@ -32,11 +32,11 @@ export default function Industries() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">INDUSTRIES WE SERVE</span>
           <h1>
-            Technology That Understands
+            Technology That Understands{' '}
             <span className="cx-it">Your Industry.</span>
           </h1>
           <p>
-            Every sector carries distinct workflows, compliance expectations, and user behaviors.
+            Every sector carries distinct workflows, compliance expectations and user behaviors.
             CoxFuture builds software engineered around real domain realities.
           </p>
         </div>
