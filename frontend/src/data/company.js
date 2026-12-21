@@ -3,10 +3,10 @@ export const COMPANY_INFO = {
   shortName: "CoxFuture",
   logo: "/images/coxfuture-logo.webp",
   tagline: "Building Tomorrow's Technology Today.",
-  heroHeadlineMain: "Building Digital Experiences That",
-  heroHeadlineAccent: "Move Businesses Forward.",
+  heroHeadlineMain: "Building Digital Experiences",
+  heroHeadlineAccent: "That Move Businesses Forward.",
   heroDescription:
-    "Based in Noida, CoxFuture builds websites and mobile apps for businesses across India and accepts projects from international clients. SEO and Meta Ads are secondary services.",
+    "CoxFuture transforms business ideas into powerful digital products through custom software development, web and mobile applications, AI-powered solutions, and scalable technology.",
   aboutHeadingMain: "Building Tomorrow's",
   aboutHeadingAccent: "Technology Today.",
   aboutDescription:
