@@ -135,7 +135,7 @@ export default function FounderVideoPanel({ video }) {
   return (
     <motion.div
       className="cx-leader-video-card"
-      initial={{ opacity: 0, y: 20 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.55, delay: 0.08 }}

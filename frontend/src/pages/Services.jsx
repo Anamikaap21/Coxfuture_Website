@@ -6,8 +6,8 @@ import './Services.css';
 
 export default function Services() {
   return (
-    <main id="main-content" className="cx-page">
-      <section className="cx-subpage-hero">
+    <main id="main-content" className="cx-page cx-services-page">
+      <section className="cx-subpage-hero cx-services-hero">
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">OUR SERVICES</span>
           <h1>
@@ -19,12 +19,27 @@ export default function Services() {
             other engineering services. CoxFuture is based in Noida and accepts projects across
             India and internationally.
           </p>
+          <div className="cx-services-hero-actions">
+            <a href="#services-list">Explore services <span aria-hidden="true">&darr;</span></a>
+            <a href="/contact">Discuss a project <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <aside className="cx-services-hero-index" aria-label="Explore services">
+            <span className="cx-services-index-kicker">START HERE / 01—03</span>
+            <h2>What can we build together?</h2>
+            <a href="/services/web-development"><span>01</span> Website development <b aria-hidden="true">&#8599;</b></a>
+            <a href="/services/mobile-app-development"><span>02</span> Mobile app development <b aria-hidden="true">&#8599;</b></a>
+            <a href="#services-list"><span>03</span> More engineering services <b aria-hidden="true">&darr;</b></a>
+          </aside>
         </div>
       </section>
 
-      <section className="cx-band cx-band-grey">
+      <section id="services-list" className="cx-band cx-band-grey cx-services-list">
         <div className="cx-container">
-          <div className="cx-services-grid">
+          <div className="cx-services-heading">
+          <div><span className="cx-eyebrow ink">OUR CAPABILITIES</span><h2>Find the right service for your next step.</h2></div>
+          <p>From a new website to a custom platform, explore the capabilities that fit your project.</p>
+        </div>
+        <div className="cx-services-grid">
             {PRIORITIZED_SERVICES.map((service, idx) => (
               <ServiceCard key={service.slug} service={service} index={idx} />
             ))}

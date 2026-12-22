@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "api.dicebear.com",
       },
+      {
+        protocol: "https",
+        hostname: "businessfirms.co",
+        pathname: "/images/bfirms-certified.png",
+      },
     ],
   },
 };

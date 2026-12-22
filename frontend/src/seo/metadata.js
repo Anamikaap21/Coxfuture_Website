@@ -1,5 +1,7 @@
 import { COMPANY_INFO } from '../data/company.js';
 import { SERVICES } from '../data/services.js';
+import { SERVICE_CONTENT } from '../data/serviceContent.js';
+import { INDUSTRIES } from '../data/industries.js';
 
 export const SITE_URL = 'https://coxfuture.com';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/og-coxfuture.png`;
@@ -8,10 +10,18 @@ const INDEX_ROBOTS = 'index,follow,max-image-preview:large,max-snippet:-1,max-vi
 const NOINDEX_ROBOTS = 'noindex,follow';
 
 const PAGES = {
+  ...Object.fromEntries(INDUSTRIES.map((industry) => [
+    `/industries/${industry.slug}`,
+    {
+      title: `${industry.name} Software Solutions | CoxFuture`,
+      description: industry.shortDescription,
+      label: industry.name,
+    },
+  ])),
   '/': {
     title: 'Software Development Company in Noida Sector 63 | CoxFuture',
     description:
-      'CoxFuture is based in Noida Sector 63 and focuses on websites and mobile apps for clients across India and internationally. SEO and Meta Ads are secondary.',
+      'CoxFuture builds websites, mobile apps and custom software in Noida for businesses across India and internationally. Discuss your project with us.',
     label: 'Home',
   },
   '/about': {
@@ -64,43 +74,9 @@ const PAGES = {
   },
 };
 
-const SERVICE_METADATA = {
-  'custom-software-development': {
-    title: 'Custom Software Development in Noida | CoxFuture',
-    description:
-      'Plan custom software for business workflows with CoxFuture in Noida. Discuss your requirements, integrations and project scope.',
-  },
-  'web-development': {
-    title: 'Website Development Company in Noida | CoxFuture',
-    description:
-      'CoxFuture builds business websites and web applications from Noida for clients across India and internationally. Discuss your website project.',
-  },
-  'cloud-solutions': {
-    title: 'Cloud Solutions for Businesses in India | CoxFuture',
-    description:
-      'Discuss cloud architecture, migration or DevOps needs with CoxFuture. Project scope and platforms are defined around your requirements.',
-  },
-  'ai-machine-learning': {
-    title: 'AI & Machine Learning Solutions in India | CoxFuture',
-    description:
-      'Explore AI and machine-learning development for defined business use cases. Discuss data needs, integrations and project scope with CoxFuture.',
-  },
-  'mobile-app-development': {
-    title: 'Mobile App Development Company in Noida | CoxFuture',
-    description:
-      'CoxFuture plans mobile applications for businesses in Noida and across India. Discuss users, platforms and app requirements before defining scope.',
-  },
-  cybersecurity: {
-    title: 'Cybersecurity Services in India | CoxFuture',
-    description:
-      'Discuss application and infrastructure security needs with CoxFuture. Assessment scope and remediation work are agreed for each project.',
-  },
-  'data-analytics': {
-    title: 'Data Analytics Services in India | CoxFuture',
-    description:
-      'Discuss data analytics and business intelligence needs with CoxFuture. Data sources, reporting goals and project scope are defined before work begins.',
-  },
-};
+const SERVICE_METADATA = Object.fromEntries(
+  Object.entries(SERVICE_CONTENT).map(([slug, { title, description }]) => [slug, { title, description }])
+);
 
 const SERVICE_PATHS = SERVICES.map((service) => `/services/${service.slug}`);
 
@@ -136,6 +112,9 @@ function getBreadcrumbs(pathname, service) {
   }
 
   const page = PAGES[pathname];
+  if (page && pathname.startsWith('/industries/')) {
+    items.push({ name: 'Industries', url: `${SITE_URL}/industries` });
+  }
   if (page) items.push({ name: page.label, url: absoluteUrl(pathname) });
   return items;
 }
@@ -213,7 +192,7 @@ function getStructuredData(pathname, page, service) {
       '@id': `${absoluteUrl(pathname)}#service`,
       name: service.title,
       serviceType: service.title,
-      description: service.overview,
+      description: SERVICE_CONTENT[service.slug].intro,
       url: absoluteUrl(pathname),
       provider: { '@id': organizationId },
       areaServed: ['Noida', 'North India', 'India', 'International clients'],

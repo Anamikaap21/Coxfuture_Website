@@ -116,7 +116,7 @@ export default function Home() {
               software development company focused on website development and
               mobile app development. We work with clients across India and
               accept projects from international clients. SEO and Meta Ads are
-              secondary services.
+              also available.
             </p>
           </div>
 
@@ -217,7 +217,7 @@ export default function Home() {
                   </div>
                   <h3>{ind.name}</h3>
                   <p>{ind.shortDescription}</p>
-                  <Link to={`/industries#${ind.slug}`} className="cx-ind-link">
+                  <Link to={`/industries/${ind.slug}`} className="cx-ind-link">
                     <span>View Solutions</span>
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </Link>
@@ -258,7 +258,7 @@ export default function Home() {
                 <motion.div
                   key={pillar.label}
                   className="cx-pillar-card"
-                  initial={{ opacity: 0, y: 18 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.45, delay: idx * 0.06 }}
@@ -383,7 +383,7 @@ export default function Home() {
             </div>
           </div>
 
-          <AnimatePresence mode="wait">
+          <AnimatePresence initial={false} mode="wait">
             <motion.div
               key={activeProject.id}
               className="cx-case-body"

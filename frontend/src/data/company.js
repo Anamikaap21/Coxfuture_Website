@@ -3,14 +3,14 @@ export const COMPANY_INFO = {
   shortName: "CoxFuture",
   logo: "/images/coxfuture-logo.webp",
   tagline: "Building Tomorrow's Technology Today.",
-  heroHeadlineMain: "Building Digital Experiences",
-  heroHeadlineAccent: "That Move Businesses Forward.",
+  heroHeadlineMain: "Website & App Development",
+  heroHeadlineAccent: "For Businesses in Noida and Beyond.",
   heroDescription:
-    "CoxFuture transforms business ideas into powerful digital products through custom software development, web and mobile applications, AI-powered solutions, and scalable technology.",
+    "CoxFuture designs and develops websites and mobile apps for businesses in India and internationally. Based in Noida, we also build custom software and practical AI solutions.",
   aboutHeadingMain: "Building Tomorrow's",
   aboutHeadingAccent: "Technology Today.",
   aboutDescription:
-    "Based in Noida, CoxFuture Technologies focuses on website and mobile app development for clients across India and internationally. SEO and Meta Ads are secondary services. Project scope is discussed around each business's requirements.",
+    "Based in Noida, CoxFuture Technologies focuses on website and mobile app development for clients across India and internationally. We also offer SEO and Meta Ads. Project scope is discussed around each business's requirements.",
   address: {
     line1: "LG-05, Dallas 1 Business Park, H-202, H Block",
     line2: "Sector 63, Noida, Uttar Pradesh 201309",

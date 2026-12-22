@@ -169,7 +169,7 @@ export default function Navbar() {
                         {INDUSTRIES.map((ind) => (
                           <Link
                             key={ind.slug}
-                            to={`/industries#${ind.slug}`}
+                            to={`/industries/${ind.slug}`}
                             className="cx-mega-card"
                           >
                             <span className="cx-mega-num">{ind.number}</span>
@@ -325,7 +325,7 @@ export default function Navbar() {
                         All Industries
                       </Link>
                       {INDUSTRIES.map((ind) => (
-                        <Link key={ind.slug} to={`/industries#${ind.slug}`}>
+                        <Link key={ind.slug} to={`/industries/${ind.slug}`}>
                           {ind.name}
                         </Link>
                       ))}

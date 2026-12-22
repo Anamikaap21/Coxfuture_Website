@@ -97,7 +97,7 @@ export default function About() {
           <motion.div
             className="cx-ab-hero-copy"
             variants={heroStagger}
-            initial="hidden"
+            initial={false}
             animate="visible"
           >
             <motion.span variants={heroFadeUp} className="cx-eyebrow light">
@@ -112,7 +112,7 @@ export default function About() {
             <motion.p variants={heroFadeUp} className="cx-ab-hero-desc">
               CoxFuture Technologies is based in Noida, Uttar Pradesh. Its primary focus is website
               and mobile app development for clients across India and internationally, with SEO and
-              Meta Ads as secondary services.
+              Meta Ads as additional services.
             </motion.p>
 
             <motion.div variants={heroFadeUp} className="cx-ab-hero-actions">
@@ -128,7 +128,7 @@ export default function About() {
           {/* Right Editorial Visual Composition */}
           <motion.div
             className="cx-ab-hero-visual"
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
           >
@@ -199,7 +199,7 @@ export default function About() {
             {/* Tile 1: Mission & Quality Philosophy */}
             <motion.article
               className="cx-ab-bento-card cx-b-mission"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45 }}
@@ -219,7 +219,7 @@ export default function About() {
             <motion.a
               href="#location"
               className="cx-ab-bento-card cx-b-location"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: 0.05 }}
@@ -241,7 +241,7 @@ export default function About() {
             <motion.a
               href="#leadership"
               className="cx-ab-bento-card cx-b-leader"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: 0.1 }}
@@ -268,7 +268,7 @@ export default function About() {
             {/* Tile 4: Our Capabilities */}
             <motion.div
               className="cx-ab-bento-card cx-b-caps"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: 0.12 }}
@@ -284,7 +284,7 @@ export default function About() {
             {/* Tile 5: What We Build */}
             <motion.div
               className="cx-ab-bento-card cx-b-build"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: 0.16 }}
@@ -305,7 +305,7 @@ export default function About() {
             {/* Tile 6: Engagement Models Row */}
             <motion.div
               className="cx-ab-bento-card cx-b-models"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: 0.2 }}
@@ -364,7 +364,7 @@ export default function About() {
                   className={`cx-ab-cap-card ${isHighlighted ? 'is-accent' : ''}`}
                   onMouseEnter={() => setHoveredCap(cap.number)}
                   onMouseLeave={() => setHoveredCap(null)}
-                  initial={{ opacity: 0, y: 18 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.45, delay: idx * 0.04 }}
@@ -425,7 +425,7 @@ export default function About() {
               <motion.article
                 key={pillar.label}
                 className="cx-ab-pillar-card"
-                initial={{ opacity: 0, y: 16 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
@@ -442,7 +442,7 @@ export default function About() {
               <motion.div
                 key={item.number}
                 className="cx-ab-promise-row"
-                initial={{ opacity: 0, y: 16 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
@@ -477,7 +477,7 @@ export default function About() {
             <div className="cx-leader-grid">
               <motion.article
                 className="cx-leader-showcase"
-                initial={{ opacity: 0, y: 20 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.55 }}

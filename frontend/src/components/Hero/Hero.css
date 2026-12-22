@@ -102,7 +102,7 @@
   font-size: clamp(42px, 5.2vw, 74px);
   line-height: 1.04;
   letter-spacing: -0.015em;
-  color: var(--violet-electric);
+  color: #c7b4ff;
 }
 
 .cx-hero-sub {

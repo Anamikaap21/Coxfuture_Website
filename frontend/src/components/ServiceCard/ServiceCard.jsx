@@ -30,7 +30,7 @@ export default function ServiceCard({ service, index = 0 }) {
       className={`cx-svc-card ${isFeatured ? 'is-featured' : ''} ${
         isCharcoal ? 'is-charcoal' : ''
       }`}
-      initial={{ opacity: 0, y: 24 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.55, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] }}

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
 import { footerLinks, SITE_CONFIG, socialLinks } from "@/lib/constants";
@@ -57,6 +58,28 @@ export function Footer() {
                   {item.label}
                 </a>
               ))}
+            </div>
+
+            <div
+              className="flex flex-wrap items-center gap-2"
+              role="group"
+              aria-label="Company certifications"
+            >
+              <a
+                href="https://businessfirms.co/company/coxfuture-technologies-pvt-ltd"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BusinessFirms certified company profile"
+                className="inline-flex items-center justify-center transition-transform hover:-translate-y-0.5"
+              >
+                <Image
+                  src="https://businessfirms.co/images/bfirms-certified.png"
+                  alt="BusinessFirms certified company badge"
+                  width={200}
+                  height={220}
+                  className="h-[70px] w-16 shrink-0 object-contain"
+                />
+              </a>
             </div>
           </div>
 

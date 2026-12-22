@@ -45,6 +45,23 @@ export default function Footer() {
                 </a>
               ))}
             </div>
+            <div className="cx-footer-badges" role="group" aria-label="Company certifications">
+              <a
+                href="https://businessfirms.co/company/coxfuture-technologies-pvt-ltd"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BusinessFirms certified company profile"
+                className="cx-businessfirms-badge"
+              >
+                <img
+                  src="https://businessfirms.co/images/bfirms-certified.png"
+                  alt="BusinessFirms certified company badge"
+                  width="200"
+                  height="220"
+                  loading="lazy"
+                />
+              </a>
+            </div>
           </div>
 
           <div className="cx-footer-cols">

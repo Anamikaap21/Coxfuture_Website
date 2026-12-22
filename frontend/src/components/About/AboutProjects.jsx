@@ -42,7 +42,7 @@ export default function AboutProjects() {
         </div>
 
         {/* Featured Case Study Card */}
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           <motion.article
             key={featured.id}
             className="cx-ab-proj-feature"

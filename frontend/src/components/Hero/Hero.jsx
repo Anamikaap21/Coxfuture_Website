@@ -61,7 +61,7 @@ export default function Hero() {
           <motion.div
             className="cx-hero-copy"
             variants={containerVariants}
-            initial="hidden"
+            initial="visible"
             animate="visible"
           >
             <motion.span variants={itemVariants} className="cx-hero-kicker">

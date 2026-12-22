@@ -1,171 +1,87 @@
-"use client";
+import {
+  BarChart3,
+  BrainCircuit,
+  Cloud,
+  ShieldCheck,
+  Smartphone,
+} from "lucide-react";
+import styles from "./HeroCanvas.module.css";
 
-import React, { Component, useEffect, useRef, useState } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, MeshDistortMaterial } from "@react-three/drei";
-import type * as THREE from "three";
+const technologyNodes = [
+  { label: "AI & ML", Icon: BrainCircuit, className: styles.ai },
+  { label: "Cloud", Icon: Cloud, className: styles.cloud },
+  { label: "Mobile", Icon: Smartphone, className: styles.mobile },
+  { label: "Security", Icon: ShieldCheck, className: styles.security },
+  { label: "Analytics", Icon: BarChart3, className: styles.analytics },
+];
 
-class CanvasErrorBoundary extends Component<
-  { fallback: React.ReactNode; children: React.ReactNode },
-  { hasError: boolean }
-> {
-  constructor(props: { fallback: React.ReactNode; children: React.ReactNode }) {
-    super(props);
-    this.state = { hasError: false };
-  }
-
-  static getDerivedStateFromError() {
-    return { hasError: true };
-  }
-
-  render() {
-    if (this.state.hasError) {
-      return this.props.fallback;
-    }
-    return this.props.children;
-  }
-}
-
-export function HeroSvgFallback() {
+export function HeroCanvas() {
   return (
-    <div className="relative flex h-full w-full items-center justify-center">
-      <div className="absolute h-72 w-72 rounded-full bg-brand-gradient opacity-25 blur-[70px]" />
-      <svg
-        viewBox="0 0 360 360"
-        className="h-[300px] w-[300px] animate-pulse sm:h-[360px] sm:w-[360px]"
-        style={{ animationDuration: "5s" }}
-        aria-hidden="true"
-      >
+    <div className={styles.universe} aria-hidden="true">
+      <div className={styles.aura} />
+      <svg className={styles.trails} viewBox="0 0 500 500" fill="none">
         <defs>
-          <linearGradient id="blobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#7C3AED" />
-            <stop offset="50%" stopColor="#3B82F6" />
-            <stop offset="100%" stopColor="#06B6D4" />
+          <linearGradient id="hero-trail-a" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#eae3ff" stopOpacity=".08" />
+            <stop offset="50%" stopColor="#8152f5" stopOpacity=".8" />
+            <stop offset="100%" stopColor="#eae3ff" stopOpacity=".1" />
+          </linearGradient>
+          <linearGradient id="hero-trail-b" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="#8152f5" stopOpacity=".12" />
+            <stop offset="50%" stopColor="#eae3ff" stopOpacity=".8" />
+            <stop offset="100%" stopColor="#5125b8" stopOpacity=".12" />
           </linearGradient>
         </defs>
-        <path
-          d="M180 34 C252 34 316 88 324 162 C332 236 278 314 198 326 C118 338 44 278 36 198 C28 118 108 34 180 34 Z"
-          fill="url(#blobGrad)"
-          fillOpacity="0.28"
-          stroke="url(#blobGrad)"
-          strokeWidth="2"
-        />
-        <circle
-          cx="180"
-          cy="180"
-          r="92"
-          fill="none"
-          stroke="rgba(255,255,255,0.16)"
-          strokeDasharray="8 6"
-          strokeWidth="1.5"
-        />
-        <circle cx="180" cy="180" r="46" fill="url(#blobGrad)" fillOpacity="0.5" />
+        <path d="M250 250 Q150 140 86 104" stroke="url(#hero-trail-a)" strokeWidth="1.5" strokeDasharray="5 7" />
+        <path d="M250 250 Q348 140 414 104" stroke="url(#hero-trail-b)" strokeWidth="1.5" strokeDasharray="5 7" />
+        <path d="M250 250 Q364 238 444 254" stroke="url(#hero-trail-a)" strokeWidth="1.5" strokeDasharray="4 7" />
+        <path d="M250 250 Q348 352 410 398" stroke="url(#hero-trail-b)" strokeWidth="1.5" strokeDasharray="5 7" />
+        <path d="M250 250 Q150 352 88 398" stroke="url(#hero-trail-a)" strokeWidth="1.5" strokeDasharray="5 7" />
+        <path d="M250 250 Q136 238 56 254" stroke="url(#hero-trail-b)" strokeWidth="1.5" strokeDasharray="4 7" />
       </svg>
-    </div>
-  );
-}
 
-function DistortedOrb({
-  pointer,
-}: {
-  pointer: React.MutableRefObject<{ x: number; y: number }>;
-}) {
-  const meshRef = useRef<THREE.Mesh>(null);
-  const wireRef = useRef<THREE.Mesh>(null);
-
-  useFrame((state, delta) => {
-    const t = state.clock.getElapsedTime();
-    if (meshRef.current) {
-      meshRef.current.rotation.y += delta * 0.28;
-      meshRef.current.rotation.x +=
-        (pointer.current.y * 0.45 - meshRef.current.rotation.x) * 0.05;
-      meshRef.current.rotation.z +=
-        (-pointer.current.x * 0.35 - meshRef.current.rotation.z) * 0.05;
-    }
-    if (wireRef.current) {
-      wireRef.current.rotation.y = -t * 0.16;
-      wireRef.current.rotation.x = t * 0.1;
-    }
-  });
-
-  return (
-    <Float speed={2} rotationIntensity={0.35} floatIntensity={0.8}>
-      <group>
-        <mesh ref={meshRef} scale={1.65}>
-          <icosahedronGeometry args={[1, 6]} />
-          <MeshDistortMaterial
-            color="#5B46F6"
-            emissive="#1E1B4B"
-            emissiveIntensity={0.6}
-            roughness={0.18}
-            metalness={0.78}
-            distort={0.38}
-            speed={2.2}
-          />
-        </mesh>
-
-        <mesh ref={wireRef} scale={2.15}>
-          <icosahedronGeometry args={[1, 1]} />
-          <meshBasicMaterial
-            color="#06B6D4"
-            wireframe
-            transparent
-            opacity={0.22}
-          />
-        </mesh>
-      </group>
-    </Float>
-  );
-}
-
-export default function HeroCanvas() {
-  const pointer = useRef({ x: 0, y: 0 });
-  const [webglReady, setWebglReady] = useState(true);
-
-  useEffect(() => {
-    try {
-      const canvas = document.createElement("canvas");
-      const gl =
-        canvas.getContext("webgl2") ||
-        canvas.getContext("webgl") ||
-        canvas.getContext("experimental-webgl");
-      if (!gl) setWebglReady(false);
-    } catch {
-      setWebglReady(false);
-    }
-
-    const onMove = (e: MouseEvent) => {
-      pointer.current.x = (e.clientX / window.innerWidth) * 2 - 1;
-      pointer.current.y = (e.clientY / window.innerHeight) * 2 - 1;
-    };
-
-    window.addEventListener("mousemove", onMove, { passive: true });
-    return () => window.removeEventListener("mousemove", onMove);
-  }, []);
-
-  if (!webglReady) {
-    return <HeroSvgFallback />;
-  }
-
-  return (
-    <CanvasErrorBoundary fallback={<HeroSvgFallback />}>
-      <div className="relative h-[420px] w-full lg:h-[520px]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-12 rounded-full bg-brand-gradient opacity-20 blur-[90px]"
-        />
-        <Canvas
-          dpr={[1, 1.75]}
-          camera={{ position: [0, 0, 5.2], fov: 42 }}
-          gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
-        >
-          <ambientLight intensity={0.8} />
-          <directionalLight position={[4, 5, 4]} intensity={2.2} color="#06B6D4" />
-          <directionalLight position={[-4, -3, 2]} intensity={1.8} color="#7C3AED" />
-          <pointLight position={[0, 3, 3]} intensity={1.5} color="#3B82F6" />
-          <DistortedOrb pointer={pointer} />
-        </Canvas>
+      <div className={`${styles.ring} ${styles.ringOne}`}>
+        <span className={`${styles.orbiter} ${styles.orbiterTop}`} />
+        <span className={`${styles.orbiter} ${styles.orbiterBottom}`} />
       </div>
-    </CanvasErrorBoundary>
+      <div className={`${styles.ring} ${styles.ringTwo}`}>
+        <span className={`${styles.orbiter} ${styles.orbiterSide}`} />
+      </div>
+      <div className={`${styles.ring} ${styles.ringThree}`} />
+
+      <span className={`${styles.particle} ${styles.particleOne}`} />
+      <span className={`${styles.particle} ${styles.particleTwo}`} />
+      <span className={`${styles.particle} ${styles.particleThree}`} />
+      <span className={`${styles.particle} ${styles.particleFour}`} />
+      <span className={styles.hexFacet} />
+      <span className={styles.diamondFacet} />
+
+      <div className={styles.sphere}>
+        <div className={styles.sphereSheen} />
+        <svg className={styles.wireframe} viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="88" />
+          <ellipse cx="100" cy="100" rx="88" ry="34" />
+          <ellipse cx="100" cy="100" rx="88" ry="62" />
+          <ellipse cx="100" cy="100" rx="34" ry="88" />
+          <ellipse cx="100" cy="100" rx="62" ry="88" />
+          <line x1="12" y1="100" x2="188" y2="100" />
+          <line x1="100" y1="12" x2="100" y2="188" />
+        </svg>
+        <svg className={styles.innerWireframe} viewBox="0 0 200 200" fill="none">
+          <polygon points="100,24 166,62 166,138 100,176 34,138 34,62" />
+          <polygon points="100,46 146,73 146,127 100,154 54,127 54,73" />
+        </svg>
+        <div className={styles.coreGlow} />
+      </div>
+
+      {technologyNodes.map(({ label, Icon, className }) => (
+        <div key={label} className={`${styles.node} ${className}`}>
+          <span className={styles.nodeIcon}>
+            <Icon size={16} strokeWidth={2} />
+          </span>
+          <span className={styles.nodeLabel}>{label}</span>
+        </div>
+      ))}
+    </div>
   );
 }

@@ -49,7 +49,7 @@ export default function ProcessSection() {
                   className={`cx-timeline-node ${isActive ? 'is-active' : ''} ${
                     isPassed ? 'is-passed' : ''
                   }`}
-                  initial={{ opacity: 0, y: 18 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ duration: 0.45, delay: idx * 0.05 }}
@@ -63,7 +63,7 @@ export default function ProcessSection() {
             })}
           </div>
 
-          <AnimatePresence mode="wait">
+          <AnimatePresence initial={false} mode="wait">
             <motion.div
               key={activeStep.number}
               className="cx-step-spotlight"
@@ -90,7 +90,7 @@ export default function ProcessSection() {
             <motion.li
               key={step.number}
               className="cx-vstep"
-              initial={{ opacity: 0, x: -16 }}
+              initial={false}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: idx * 0.04 }}

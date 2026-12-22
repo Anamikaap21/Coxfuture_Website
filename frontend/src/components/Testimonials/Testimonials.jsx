@@ -50,7 +50,7 @@ export default function Testimonials() {
             “
           </div>
 
-          <AnimatePresence mode="wait">
+          <AnimatePresence initial={false} mode="wait">
             <motion.blockquote
               key={current.id}
               initial={{ opacity: 0, y: 14 }}

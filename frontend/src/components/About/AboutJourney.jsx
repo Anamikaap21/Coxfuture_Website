@@ -46,7 +46,7 @@ export default function AboutJourney() {
           </div>
         </div>
 
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           <motion.div
             key={current.number}
             className="cx-ab-jstage"

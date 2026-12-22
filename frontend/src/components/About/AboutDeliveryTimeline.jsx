@@ -53,7 +53,7 @@ export default function AboutDeliveryTimeline() {
                   className={`cx-ab-dnode ${isActive ? 'is-active' : ''} ${
                     isPassed ? 'is-passed' : ''
                   }`}
-                  initial={{ opacity: 0, y: 18 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ duration: 0.45, delay: idx * 0.05 }}
@@ -68,7 +68,7 @@ export default function AboutDeliveryTimeline() {
             })}
           </div>
 
-          <AnimatePresence mode="wait">
+          <AnimatePresence initial={false} mode="wait">
             <motion.div
               key={current.number}
               className="cx-ab-dspotlight"
@@ -95,7 +95,7 @@ export default function AboutDeliveryTimeline() {
             <motion.li
               key={step.number}
               className="cx-ab-vitem"
-              initial={{ opacity: 0, x: -14 }}
+              initial={false}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.4, delay: idx * 0.04 }}

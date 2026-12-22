@@ -38,6 +38,7 @@ export function AppContent() {
           <Route path="/services" element={<Services />} />
           <Route path="/services/:slug" element={<ServiceDetail />} />
           <Route path="/industries" element={<Industries />} />
+          <Route path="/industries/:slug" element={<Industries />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/careers" element={<Careers />} />

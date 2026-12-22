@@ -21,12 +21,11 @@ export default function Portfolio() {
         <div className="cx-subpage-hero-inner">
           <span className="cx-eyebrow light">PORTFOLIO &amp; CASE STUDIES</span>
           <h1>
-            Innovation{' '}
-            <span className="cx-it">Gallery.</span>
+            Website &amp; App{' '}
+            <span className="cx-it">Portfolio.</span>
           </h1>
           <p>
-            We turn ideas into impactful digital experiences — combining thoughtful design,
-            reliable architecture and business-focused engineering.
+            Explore selected website, mobile app and software projects featured by CoxFuture across different industries.
           </p>
         </div>
       </section>
@@ -50,7 +49,7 @@ export default function Portfolio() {
             <motion.article
               key={proj.id}
               className="cx-port-card"
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: idx * 0.05 }}
             >

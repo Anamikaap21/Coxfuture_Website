@@ -85,6 +85,32 @@
   color: var(--white);
 }
 
+.cx-footer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.cx-businessfirms-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.cx-businessfirms-badge:hover {
+  transform: translateY(-2px);
+}
+
+.cx-businessfirms-badge img {
+  display: block;
+  width: 64px;
+  height: 70px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
 .cx-footer-cols {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

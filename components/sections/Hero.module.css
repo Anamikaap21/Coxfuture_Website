@@ -1,0 +1,243 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: max(760px, 100svh);
+  width: 100%;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(680px 560px at 84% 34%, rgba(116, 56, 221, 0.58), transparent 72%),
+    radial-gradient(560px 420px at 12% 100%, rgba(77, 34, 157, 0.65), transparent 72%),
+    linear-gradient(145deg, #24202f 0%, #30175e 62%, #4820a0 100%);
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hexGrid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.88;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 84 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M21 0h42l21 36-21 36H21L0 36z' fill='none' stroke='rgba(234,227,255,0.07)' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 84px 72px;
+}
+
+.glowTop,
+.glowBottom {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(72px);
+}
+
+.glowTop {
+  top: -110px;
+  right: 7%;
+  width: 430px;
+  height: 430px;
+  background: rgba(129, 82, 245, 0.38);
+}
+
+.glowBottom {
+  bottom: -180px;
+  left: -90px;
+  width: 480px;
+  height: 420px;
+  background: rgba(81, 37, 184, 0.45);
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  width: min(calc(100% - 48px), 1280px);
+  margin: 0 auto;
+  padding: 56px 0 64px;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(360px, 0.95fr);
+  align-items: center;
+  gap: 44px;
+}
+
+.copy {
+  display: flex;
+  max-width: 700px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #e6dcff;
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.kicker::before {
+  width: 35px;
+  height: 2px;
+  flex: 0 0 auto;
+  background: linear-gradient(90deg, #8952ff, #d6c3ff);
+  content: "";
+}
+
+.heading {
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: clamp(42px, 5.2vw, 82px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+
+.headingMain {
+  display: block;
+}
+
+.headingAccent {
+  display: block;
+  margin-top: 6px;
+  color: #8952ff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(43px, 4.8vw, 74px);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+}
+
+.description {
+  max-width: 680px;
+  margin: 0;
+  color: #e0d9f0;
+  font-size: clamp(16px, 1.5vw, 23px);
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+.primaryButton,
+.secondaryButton {
+  min-height: 72px;
+  padding: 0 36px;
+  border-radius: 999px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.primaryButton {
+  background: linear-gradient(120deg, #5622bd 0%, #8248ef 100%);
+  box-shadow: 0 12px 30px rgba(58, 21, 143, 0.36);
+}
+
+.secondaryButton {
+  border: 1px solid rgba(226, 212, 255, 0.42);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.visual {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 100svh;
+  }
+
+  .inner {
+    padding-top: 112px;
+  }
+
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .copy {
+    max-width: 100%;
+  }
+
+  .visual {
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  .inner {
+    width: calc(100% - 44px);
+    padding: 104px 0 48px;
+  }
+
+  .copy {
+    gap: 18px;
+  }
+
+  .kicker {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+
+  .heading {
+    font-size: clamp(40px, 11vw, 58px);
+    letter-spacing: -0.05em;
+  }
+
+  .headingAccent {
+    font-size: clamp(38px, 10.3vw, 54px);
+    letter-spacing: -0.055em;
+  }
+
+  .desktopBreak {
+    display: none;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .actions {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    min-height: 58px;
+    padding: 0 22px;
+    font-size: 14px;
+  }
+
+  .visual {
+    max-height: 330px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy,
+  .visual {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

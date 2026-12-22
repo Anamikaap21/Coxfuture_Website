@@ -1,0 +1,383 @@
+.universe {
+  position: relative;
+  width: min(100%, 560px);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aura {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(129, 82, 245, 0.48), rgba(81, 37, 184, 0.24) 45%, transparent 72%);
+  filter: blur(40px);
+  animation: aura-pulse 7s ease-in-out infinite;
+}
+
+.trails {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ring {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ringOne {
+  width: 86%;
+  height: 86%;
+  border: 2px solid rgba(234, 227, 255, 0.46);
+  box-shadow: 0 0 22px rgba(129, 82, 245, 0.4), inset 0 0 18px rgba(129, 82, 245, 0.2);
+  transform: perspective(900px) rotateX(66deg) rotateY(-24deg);
+  animation: orbit 28s linear infinite;
+}
+
+.ringTwo {
+  width: 72%;
+  height: 72%;
+  border: 2px dashed rgba(157, 111, 255, 0.78);
+  box-shadow: 0 0 16px rgba(129, 82, 245, 0.3);
+  transform: perspective(900px) rotateX(68deg) rotateY(26deg);
+  animation: orbit-reverse 22s linear infinite;
+}
+
+.ringThree {
+  width: 96%;
+  height: 96%;
+  border: 1.5px solid rgba(234, 227, 255, 0.25);
+  transform: perspective(900px) rotateX(52deg) rotateY(4deg);
+}
+
+.orbiter {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 14px #8952ff, 0 0 24px #eae3ff;
+}
+
+.orbiterTop {
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.orbiterBottom {
+  bottom: -4px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  background: #eae3ff;
+  transform: translateX(-50%);
+}
+
+.orbiterSide {
+  top: 50%;
+  right: -4px;
+  background: #8952ff;
+  transform: translateY(-50%);
+}
+
+.sphere {
+  position: relative;
+  z-index: 2;
+  width: 44%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1.5px solid rgba(234, 227, 255, 0.52);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.58), rgba(234, 227, 255, 0.22) 22%, transparent 48%),
+    radial-gradient(circle at 68% 72%, rgba(41, 38, 51, 0.78), transparent 56%),
+    linear-gradient(145deg, #a281ff 0%, #6339ca 54%, #30205d 100%);
+  box-shadow:
+    inset -18px -22px 36px rgba(41, 38, 51, 0.62),
+    inset 12px 12px 28px rgba(234, 227, 255, 0.34),
+    0 22px 60px rgba(24, 10, 56, 0.65),
+    0 0 44px rgba(129, 82, 245, 0.45);
+  animation: sphere-float 6s ease-in-out infinite;
+}
+
+.sphereSheen {
+  position: absolute;
+  top: 8%;
+  left: 14%;
+  width: 40%;
+  height: 24%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(255, 255, 255, 0.56), transparent 72%);
+  transform: rotate(-28deg);
+}
+
+.wireframe,
+.innerWireframe {
+  position: absolute;
+  inset: 6%;
+  width: 88%;
+  height: 88%;
+  animation: orbit 42s linear infinite;
+}
+
+.wireframe circle,
+.wireframe ellipse,
+.wireframe line {
+  stroke: rgba(234, 227, 255, 0.25);
+  stroke-width: 1;
+}
+
+.innerWireframe {
+  animation-duration: 28s;
+  animation-direction: reverse;
+}
+
+.innerWireframe polygon {
+  stroke: rgba(255, 255, 255, 0.32);
+  stroke-width: 1;
+}
+
+.coreGlow {
+  position: absolute;
+  top: 33%;
+  left: 33%;
+  width: 34%;
+  height: 34%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff, #eae3ff 35%, transparent 72%);
+  opacity: 0.58;
+  filter: blur(4px);
+}
+
+.particle {
+  position: absolute;
+  z-index: 2;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #eae3ff;
+  box-shadow: 0 0 10px #8952ff, 0 0 18px rgba(234, 227, 255, 0.7);
+  animation: particle-float 5s ease-in-out infinite;
+}
+
+.particleOne {
+  top: 18%;
+  left: 16%;
+}
+
+.particleTwo {
+  top: 10%;
+  right: 24%;
+  width: 4px;
+  height: 4px;
+  animation-delay: 0.8s;
+}
+
+.particleThree {
+  right: 9%;
+  bottom: 24%;
+  width: 6px;
+  height: 6px;
+  animation-delay: 0.4s;
+}
+
+.particleFour {
+  bottom: 13%;
+  left: 20%;
+  width: 4px;
+  height: 4px;
+  animation-delay: 1.1s;
+}
+
+.hexFacet,
+.diamondFacet {
+  position: absolute;
+  z-index: 2;
+  border: 1px solid rgba(234, 227, 255, 0.28);
+  background: linear-gradient(135deg, rgba(234, 227, 255, 0.16), rgba(129, 82, 245, 0.08));
+  backdrop-filter: blur(8px);
+}
+
+.hexFacet {
+  top: 20%;
+  right: 15%;
+  width: 34px;
+  height: 38px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.diamondFacet {
+  bottom: 21%;
+  left: 16%;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  transform: rotate(45deg);
+}
+
+.node {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px 8px 9px;
+  border: 1px solid rgba(234, 227, 255, 0.3);
+  border-radius: 999px;
+  background: rgba(41, 38, 51, 0.64);
+  box-shadow: 0 14px 30px rgba(20, 10, 44, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  color: #fff;
+  white-space: nowrap;
+  backdrop-filter: blur(14px);
+  animation: node-float 4.8s ease-in-out infinite;
+}
+
+.ai {
+  top: 10%;
+  left: 5%;
+}
+
+.cloud {
+  top: 10%;
+  right: 6%;
+  animation-delay: 0.6s;
+}
+
+.mobile {
+  right: 1%;
+  bottom: 11%;
+  animation-delay: 0.9s;
+}
+
+.security {
+  bottom: 11%;
+  left: 5%;
+  animation-delay: 1.5s;
+}
+
+.analytics {
+  top: 47%;
+  left: 0;
+  animation-delay: 0.3s;
+}
+
+.nodeIcon {
+  display: flex;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(234, 227, 255, 0.35);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5125b8, #8952ff);
+  box-shadow: 0 0 14px rgba(129, 82, 245, 0.5);
+}
+
+.nodeLabel {
+  color: #e6dcff;
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+@keyframes orbit {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes orbit-reverse {
+  to {
+    rotate: -360deg;
+  }
+}
+
+@keyframes aura-pulse {
+  50% {
+    scale: 1.08;
+    opacity: 0.85;
+  }
+}
+
+@keyframes sphere-float {
+  50% {
+    translate: 0 -7px;
+  }
+}
+
+@keyframes particle-float {
+  50% {
+    translate: 0 7px;
+    opacity: 0.45;
+  }
+}
+
+@keyframes node-float {
+  50% {
+    translate: 0 5px;
+  }
+}
+
+@media (max-width: 640px) {
+  .universe {
+    width: min(100%, 340px);
+  }
+
+  .node {
+    gap: 6px;
+    padding: 6px 10px 6px 6px;
+  }
+
+  .nodeIcon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .nodeIcon svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .nodeLabel {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .node {
+    gap: 5px;
+    padding: 5px 8px 5px 5px;
+  }
+
+  .nodeIcon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .nodeLabel {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aura,
+  .ringOne,
+  .ringTwo,
+  .sphere,
+  .wireframe,
+  .innerWireframe,
+  .particle,
+  .node {
+    animation: none;
+  }
+}

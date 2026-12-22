@@ -2,7 +2,7 @@ export const FAQS = [
   {
     question: "What software development services does CoxFuture provide?",
     answer:
-      "CoxFuture is based in Noida Sector 63 and focuses on website and mobile app development. SEO and Meta Ads are secondary services. Project scope is discussed according to your requirements.",
+      "CoxFuture is based in Noida Sector 63 and focuses on website and mobile app development. It also offers SEO and Meta Ads. Project scope is discussed according to your requirements.",
   },
   {
     question: "What affects website or app development cost?",
